@@ -63,3 +63,7 @@ wilcox.test(Zn ~ body_part, data = datclean %>%
   
 wilcox.test(Pb ~ body_part, data = datclean %>% 
               filter(body_part %in% c("arm","leg"))) 
+
+
+#Can we do mixed effects modeling? 
+
